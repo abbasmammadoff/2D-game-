@@ -1,35 +1,129 @@
-Simple pygame 2D
-2 players one keyboard
+# Angry Anvils
 
-GAME BASICS
+A 2-player arcade game developed with **Python** and **Pygame** where players dodge falling anvils, collect hearts, and compete to survive until reaching the winning score.
 
-2 player
+## Features
 
-player collision
+- Two-player local multiplayer
+- Increasing game difficulty as the score increases
+- Health system with collectible hearts
+- Falling anvil obstacles
+- Sound effects and background music
+- Win and Game Over screens
+- Keyboard controls
+- Score progression and level-up effects
 
-char 1
-max and starting health = 3
-awsd
-can fly with jetpack
+## Technologies Used
 
-char 2
-max and starting health = 4
-ijkl or left right up down arrows
-can jump high
+- Python
+- Pygame
 
-hearth if collected gives +1 hearth
-each player hearth visible
+## Installation
 
-anvil will fall "randomly" and try to run from them
+### 1. Clone the repository
 
-each time anvil touches ground + 1 point
+```bash
+git clone https://github.com/abbasmammadoff/angry-anvils.git
+```
 
-1000 points is win
+### 2. Navigate to the project
 
-after 100 points anvils will come faster
+```bash
+cd angry-anvils
+```
 
-after 300 more faster
+### 3. Install Pygame
 
-after 500 max faster hard but still can win
+```bash
+pip install pygame
+```
 
-after wining game YOU WON CONGRATS
+### 4. Run the game
+
+```bash
+python main.py
+```
+
+## Controls
+
+### Player 1
+
+| Action | Key |
+|--------|-----|
+| Move Left | A |
+| Move Right | D |
+| Move Up | W |
+| Move Down | S |
+
+### Player 2
+
+| Action | Key |
+|--------|-----|
+| Move Left | Left Arrow or J |
+| Move Right | Right Arrow or L |
+| Jump | Up Arrow or I |
+
+## Gameplay
+
+- Avoid falling anvils.
+- Every collision decreases your health.
+- Collect hearts to restore health.
+- The game becomes more difficult as your score increases.
+- Reach **1000 points** to win.
+
+## Project Structure
+
+```
+angry-anvils/
+│
+├── Assets/
+│   ├── background2.png
+│   ├── anvil.png
+│   ├── heart.png
+│   ├── jetpackSTICKMAN.png
+│   ├── penguin.png
+│   ├── background_music.mp3
+│   ├── anvil.mp3
+│   ├── winner.mp3
+│   └── ...
+│
+├── main.py
+└── README.md
+```
+
+## What I Learned
+
+During this project I practiced:
+
+- Python programming
+- Object-oriented programming concepts
+- Pygame fundamentals
+- Collision detection
+- Event handling
+- Keyboard input
+- Game loops
+- Game physics
+- Sound and music integration
+- Random object generation
+- Game state management
+
+## Future Improvements
+
+- Main menu
+- Pause menu
+- Multiple maps
+- Character selection
+- Online multiplayer
+- High-score saving
+- More enemy types
+- Additional power-ups
+- Better animations
+
+## Author
+
+**Abbas Mammadov**
+
+Computer Science Student  
+SRH University Berlin
+
+GitHub: https://github.com/abbasmammadoff
